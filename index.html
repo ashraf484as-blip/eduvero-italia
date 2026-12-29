@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduVero Italia helps Bangladeshi students explore higher education opportunities in Italy, university admissions, scholarships and student life.">
+  <meta name="theme-color" content="#123c2d">
+  <title>EduVero Italia | Your Gateway to Education in Italy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#123c2d;--green2:#1d5842;--cream:#f7f3e8;--paper:#fffdf8;--gold:#c49a45;--ink:#17231d;--muted:#66736b;--line:#e7e1d4;--red:#b64038}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+    .topline{background:var(--green);color:#e8e4d8;font-size:12px;letter-spacing:.08em;text-align:center;padding:8px 16px}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--green);letter-spacing:.01em}
+    .mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:23px;background:var(--cream)}
+    .brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;margin-top:-3px}
+    nav{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:600;color:#33463b}
+    nav a:hover,.textlink:hover{color:var(--red)}.navcta,.btn{background:var(--green);color:white;padding:12px 18px;border-radius:4px;font-weight:700;font-size:13px;display:inline-flex;align-items:center;justify-content:center;transition:.2s}
+    .navcta:hover,.btn:hover{background:var(--green2);transform:translateY(-1px)}
+    .menu{display:none;border:0;background:none;font-size:25px;color:var(--green)}
+    .hero{background:var(--cream);position:relative;overflow:hidden;padding:88px 0 80px}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #d8c99e;border-radius:50%;right:-120px;top:-150px;box-shadow:0 0 0 35px rgba(196,154,69,.05),0 0 0 75px rgba(196,154,69,.04)}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;position:relative;z-index:1}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;color:var(--green);margin:0}
+    h1{font-size:clamp(42px,5.5vw,68px);max-width:680px;margin:17px 0 22px;letter-spacing:-.03em}
+    h1 em{font-style:normal;color:var(--gold)}
+    .hero p{font-size:17px;color:#526057;max-width:590px;margin:0 0 30px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--green);border:1px solid #aeb9af}
+    .hero-note{margin-top:24px;font-size:12px;color:#738078}
+    .visual{min-height:360px;position:relative;display:grid;place-items:center}
+    .arch{width:290px;height:350px;border-radius:150px 150px 8px 8px;background:linear-gradient(145deg,#d9c99f,#f0e8d4);position:relative;overflow:hidden;box-shadow:20px 24px 0 rgba(18,60,45,.08)}
+    .arch:before{content:"";position:absolute;inset:30px 32px 0;border:1px solid rgba(18,60,45,.3);border-bottom:0;border-radius:130px 130px 0 0}
+    .arch:after{content:"ITALIA";position:absolute;bottom:30px;left:0;right:0;text-align:center;font-family:"Playfair Display";font-size:35px;letter-spacing:.18em;color:var(--green);opacity:.85}
+    .sun{position:absolute;width:115px;height:115px;border-radius:50%;background:var(--gold);top:62px;left:88px;opacity:.85}
+    .columns{position:absolute;bottom:80px;left:42px;right:42px;display:flex;justify-content:space-between;align-items:end}
+    .col{height:120px;width:42px;background:#f8f2e5;border:1px solid #c8b98f;border-radius:22px 22px 0 0}
+    .col:nth-child(2){height:150px}.col:nth-child(3){height:135px}
+    .flag{position:absolute;right:4px;bottom:45px;width:62px;height:38px;display:flex;box-shadow:0 5px 15px #17231d22;transform:rotate(7deg)}
+    .flag i{flex:1}.flag i:nth-child(1){background:#16834b}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){background:#d64a42}
+    section{padding:82px 0}.section-head{max-width:680px;margin-bottom:38px}.section-head h2{font-size:clamp(30px,4vw,43px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.intro-copy{font-size:16px;color:#56635a}
+    .statbox{background:var(--green);color:#f7f3e8;padding:32px;border-radius:6px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+    .statbox strong{font-family:"Playfair Display";font-size:25px;color:#e3c47c;display:block}.statbox span{font-size:12px;color:#d4ded6}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid var(--line);padding:27px;border-radius:5px;min-height:220px;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 14px 35px #183d2a12;border-color:#d3c59e}
+    .icon{width:42px;height:42px;background:var(--cream);color:var(--green);display:grid;place-items:center;border-radius:50%;font-size:19px;margin-bottom:18px}
+    .card h3{font-size:21px;margin-bottom:10px}.card p{font-size:13px;color:var(--muted);margin:0 0 15px}.textlink{font-size:12px;font-weight:700;color:var(--green)}
+    .soft{background:#f5f2e9}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:38px}
+    .step{padding:0 23px 10px;border-left:1px solid #d9cfb8}.step:first-child{border:0;padding-left:0}
+    .num{font-family:"Playfair Display";font-size:35px;color:var(--gold)}.step h3{font-size:19px;margin:8px 0}.step p{font-size:13px;color:var(--muted)}
+    .feature{background:var(--green);color:#fff;padding:56px;border-radius:7px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:35px}
+    .feature h2{color:#fff;font-size:35px;margin:10px 0}.feature p{color:#d5dfd7;max-width:660px;margin:0}.feature .btn{background:var(--gold);color:#1b2b21;white-space:nowrap}
+    .resource-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .resource{background:white;border:1px solid var(--line);padding:20px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-radius:4px}
+    .resource b{display:block;color:var(--green);font-size:14px}.resource small{color:var(--muted);font-size:12px}
+    .arrow{color:var(--gold);font-size:20px}
+    .disclaimer{font-size:12px;color:#778078;background:#f5f2e9;padding:18px;border-left:3px solid var(--gold);margin-top:28px}
+    .contact{background:var(--cream)}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+    .contact h2{font-size:40px;margin:12px 0}.contact p{color:var(--muted)}
+    .contact-panel{background:white;border:1px solid var(--line);padding:28px;border-radius:5px}
+    .contact-panel label{display:block;font-size:12px;font-weight:700;margin:12px 0 5px;color:var(--green)}
+    .contact-panel input,.contact-panel textarea{width:100%;padding:12px;border:1px solid var(--line);font:inherit;background:#fffdf8;border-radius:3px}
+    .contact-panel textarea{min-height:100px;resize:vertical}.contact-panel button{border:0;margin-top:15px;cursor:pointer}
+    footer{background:#0d2c21;color:#d9e2da;padding:40px 0 22px}.foot{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.foot .brand{color:#fff}.foot .brand small{color:#b6c4b9}
+    footer p,footer a{font-size:12px;color:#b6c4b9}.footlinks{display:flex;gap:20px;flex-wrap:wrap}.copyright{border-top:1px solid #315244;margin-top:28px;padding-top:18px;font-size:11px;color:#9eb0a4}
+    @media(max-width:850px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:var(--paper);padding:22px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.navcta{display:none}.hero-grid,.intro-grid,.contact-grid{grid-template-columns:1fr}.visual{min-height:330px}.cards{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr);row-gap:25px}.step:nth-child(3){border:0;padding-left:0}.feature{grid-template-columns:1fr;padding:36px}.resource-list{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 30px,1140px)}.hero{padding:62px 0 48px}.hero-grid{gap:20px}.visual{min-height:300px}.arch{transform:scale(.82)}section{padding:60px 0}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step,.step:nth-child(3){border-left:1px solid #d9cfb8;padding:0 0 0 20px}.step:first-child{border-left:1px solid #d9cfb8;padding-left:20px}.statbox{padding:24px}.feature h2{font-size:29px}.foot{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="topline">A STUDENT COMMUNITY FOR BANGLADESHI STUDENTS • STUDY IN ITALY</div>
+  <header>
+    <div class="wrap nav" id="nav">
+      <a class="brand" href="#home"><span class="mark">E</span><span>EduVero Italia<small>Your Gateway to Education in Italy</small></span></a>
+      <nav>
+        <a href="#about">About</a><a href="#guides">Student Guides</a><a href="#scholarships">Scholarships</a><a href="#steps">How to Apply</a><a href="#resources">Official Resources</a>
+      </nav>
+      <a class="navcta" href="#contact">Join the Community</a>
+      <button class="menu" aria-label="Toggle navigation" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Dream. Study. Build Your Future.</div>
+          <h1>Your journey to <em>Italy</em> starts with the right guidance.</h1>
+          <p>Explore Italian universities, scholarships, admissions and student life with a community created to support Bangladeshi students at every step.</p>
+          <div class="actions"><a class="btn" href="#guides">Explore Student Guides&nbsp; →</a><a class="btn secondary" href="#resources">Browse Official Resources</a></div>
+          <div class="hero-note">Clear information • Practical guidance • A supportive student community</div>
+        </div>
+        <div class="visual" aria-label="Illustration inspired by Italian architecture">
+          <div class="arch"><div class="sun"></div><div class="columns"><span class="col"></span><span class="col"></span><span class="col"></span></div></div>
+          <div class="flag"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap intro-grid">
+        <div>
+          <div class="eyebrow">About EduVero Italia</div>
+          <div class="section-head"><h2>Making the Italian education journey easier to understand.</h2></div>
+          <div class="intro-copy">Choosing a university abroad can feel complicated. EduVero Italia brings useful information together in one place—from finding a suitable programme to understanding scholarships, applications and everyday student life in Italy.</div>
+          <p class="intro-copy">Our aim is to help students make informed decisions through accessible explanations, reliable sources and shared experiences.</p>
+        </div>
+        <div class="statbox">
+          <div><strong>01</strong><span>Find a suitable university and programme</span></div>
+          <div><strong>02</strong><span>Understand admissions and documents</span></div>
+          <div><strong>03</strong><span>Explore scholarships and funding</span></div>
+          <div><strong>04</strong><span>Prepare for student life in Italy</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="guides">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Explore the essentials</div><h2>Student guides, one step at a time.</h2><p>Start with the topic you need. We’ll keep adding practical explainers for students planning their studies in Italy.</p></div>
+        <div class="cards">
+          <article class="card"><div class="icon">⌂</div><h3>Universities & Courses</h3><p>Explore public and private universities, Bachelor’s and Master’s degrees, and English-taught programmes.</p><a class="textlink" href="https://www.universitaly.it/en" target="_blank" rel="noopener">Explore Universitaly ↗</a></article>
+          <article class="card" id="scholarships"><div class="icon">✦</div><h3>DSU Scholarships</h3><p>Understand regional financial support, possible benefits, eligibility and the documents international students may need.</p><a class="textlink" href="#resources">View official resources ↓</a></article>
+          <article class="card"><div class="icon">▤</div><h3>Admission & Documents</h3><p>Learn about academic certificates, transcripts, language requirements and university-specific application rules.</p><a class="textlink" href="https://www.universitaly.it/en/first-steps" target="_blank" rel="noopener">Read first steps ↗</a></article>
+          <article class="card"><div class="icon">◎</div><h3>Universitaly Pre-enrolment</h3><p>Understand where pre-enrolment fits into the process and why you must follow your chosen university’s instructions.</p><a class="textlink" href="https://www.universitaly.it/en/first-steps" target="_blank" rel="noopener">Official guidance ↗</a></article>
+          <article class="card"><div class="icon">✈</div><h3>Student Visa Information</h3><p>Find official visa information and check the requirements published by the competent Italian consular office.</p><a class="textlink" href="https://vistoperitalia.esteri.it/" target="_blank" rel="noopener">Visa for Italy ↗</a></article>
+          <article class="card"><div class="icon">⌖</div><h3>Life in Italy</h3><p>Prepare for accommodation, transport, healthcare, budgeting and settling into a new student environment.</p><a class="textlink" href="https://studyinitaly.esteri.it/" target="_blank" rel="noopener">Study in Italy ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="steps">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">A clear starting point</div><h2>Your study journey in four broad stages.</h2><p>Every programme and university can have different rules. Use this as an orientation—not as a substitute for checking the official requirements.</p></div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3>Research</h3><p>Choose your subject, degree level, language of instruction and universities.</p></div>
+          <div class="step"><div class="num">02</div><h3>Check requirements</h3><p>Review eligibility, deadlines, admission tests, language proof and documents.</p></div>
+          <div class="step"><div class="num">03</div><h3>Apply & pre-enrol</h3><p>Follow the university’s admission process and complete Universitaly pre-enrolment when required.</p></div>
+          <div class="step"><div class="num">04</div><h3>Visa & arrival</h3><p>If a visa is required, follow the consular instructions and prepare for your arrival.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft">
+      <div class="wrap">
+        <div class="feature">
+          <div><div class="eyebrow" style="color:#e3c47c">Scholarship awareness</div><h2>Know your options before you apply.</h2><p>DSU and other forms of student support are governed by regional or institutional rules. Learn what benefits may be available and what documents you should start checking early.</p></div>
+          <a class="btn" href="#resources">Explore official portals&nbsp; →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Start with trusted sources</div><h2>Useful official resources.</h2><p>Use official portals for the latest programme details, application rules, deadlines and visa procedures.</p></div>
+        <div class="resource-list">
+          <a class="resource" href="https://studyinitaly.esteri.it/" target="_blank" rel="noopener"><span><b>Study in Italy</b><small>Government information for international students</small></span><span class="arrow">↗</span></a>
+          <a class="resource" href="https://www.universitaly.it/en" target="_blank" rel="noopener"><span><b>Universitaly</b><small>Find programmes and access pre-enrolment information</small></span><span class="arrow">↗</span></a>
+          <a class="resource" href="https://www.universitaly.it/en/first-steps" target="_blank" rel="noopener"><span><b>Universitaly – First Steps</b><small>Overview of the study process in Italy</small></span><span class="arrow">↗</span></a>
+          <a class="resource" href="https://vistoperitalia.esteri.it/" target="_blank" rel="noopener"><span><b>Visa for Italy</b><small>Official visa information and requirements</small></span><span class="arrow">↗</span></a>
+          <a class="resource" href="https://www.mur.gov.it/en" target="_blank" rel="noopener"><span><b>Ministry of University and Research</b><small>National higher education information</small></span><span class="arrow">↗</span></a>
+          <a class="resource" href="https://www.cimea.it/" target="_blank" rel="noopener"><span><b>CIMEA</b><small>Information on foreign qualifications and recognition</small></span><span class="arrow">↗</span></a>
+        </div>
+        <div class="disclaimer"><b>Important:</b> EduVero Italia is an independent student-information community. It is not a university, government office, embassy, scholarship authority or visa agency. Information is general and may change. Always verify requirements with the relevant university, regional scholarship body and Italian consular authority. Admission, scholarships and visas are never guaranteed.</div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div><div class="eyebrow">Stay connected</div><h2>Let’s make your next step clearer.</h2><p>Follow EduVero Italia for student guides, scholarship explainers, application updates and practical information about studying in Italy.</p><p><b>Dream. Study. Build Your Future.</b></p></div>
+        <div class="contact-panel">
+          <h3 style="font-size:23px">Connect with EduVero Italia</h3>
+          <p style="font-size:13px">This starter website is ready for your official social links and contact details.</p>
+          <label for="name">Your name</label><input id="name" placeholder="Enter your name">
+          <label for="email">Email address</label><input id="email" type="email" placeholder="you@example.com">
+          <label for="message">What would you like to know?</label><textarea id="message" placeholder="Write your question..."></textarea>
+          <button class="btn" onclick="sendEmail()">Prepare message&nbsp; →</button>
+          <p style="font-size:11px;margin-bottom:0">This button opens your email app; it does not submit data to a server.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div><a class="brand" href="#home"><span class="mark">E</span><span>EduVero Italia<small>Your Gateway to Education in Italy</small></span></a><p>Dream. Study. Build Your Future.</p></div>
+        <div class="footlinks"><a href="#about">About</a><a href="#guides">Guides</a><a href="#resources">Resources</a><a href="#contact">Contact</a></div>
+      </div>
+      <div class="copyright">© <span id="year"></span> EduVero Italia. Independent educational information community. All rights reserved.</div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function sendEmail(){
+      const n=document.getElementById('name').value.trim(), e=document.getElementById('email').value.trim(), m=document.getElementById('message').value.trim();
+      const subject=encodeURIComponent('Enquiry for EduVero Italia');
+      const body=encodeURIComponent(`Name: ${n}\nEmail: ${e}\n\n${m}`);
+      // Replace the placeholder below with the page's real contact email before publishing.
+      window.location.href=`mailto:YOUR-EMAIL@example.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
